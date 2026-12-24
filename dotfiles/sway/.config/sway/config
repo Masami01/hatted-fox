@@ -26,7 +26,7 @@ set $file_manager yazi
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
-output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
+output * bg /home/masami/hatted-fox/wallpaper.jpg fill
 #
 # Example configuration:
 #
@@ -83,7 +83,7 @@ input type:keyboard {
 
     bindsym $mod+b exec $browser
 
-    bindsym $mod+e exec $file_explorer
+    bindsym $mod+e exec $term -e $file_manager
 
     # Drag floating windows by holding down $mod and left mouse button.
     # Resize them with right mouse button + $mod.
