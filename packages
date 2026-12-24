@@ -1,0 +1,8 @@
+# base desktop packages
+sway
+waybar
+kitty
+fuzzle
+neovim
+lightdm-gtk
+
