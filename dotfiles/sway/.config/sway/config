@@ -32,6 +32,38 @@ output * bg /home/masami/hatted-fox/wallpaper.jpg fill
 #
 output Virtual-1 resolution 1920x1080 position 1920,0
 #
+
+# Sway client colors mapped
+
+set $bg        #17130f
+set $bg_alt    #221c17
+set $surface   #2f2720
+set $selection #4a3a2c
+set $muted     #978675
+
+set $fg        #eadfcf
+set $bright    #fbf3e4
+set $fox       #e8772e
+set $red       #d9534a
+set $amber     #e5b454
+set $moss      #9bab5e
+set $lichen    #6fae98
+set $dusk      #7c9cbf
+set $plum      #b9849f
+
+# class                  border     bground    text       indicator  child_border
+client.focused           $fox       $surface   $bright    $amber     $fox
+client.focused_inactive  $selection $bg_alt    $fg        $muted     $bg_alt
+client.unfocused         $bg_alt    $bg        $muted     $bg_alt    $bg
+client.urgent            $red       $surface   $bright    $amber     $red
+client.placeholder       $bg_alt    $bg        $muted     $bg_alt    $bg
+client.background        $bg
+
+# gaps
+gaps inner 8
+gaps outer 4
+smart_gaps on
+
 # You can get the names of your outputs by running: swaymsg -t get_outputs
 
 ### Idle configuration
