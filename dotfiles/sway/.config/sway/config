@@ -17,7 +17,7 @@ set $right l
 # Your preferred terminal emulator
 set $term kitty
 # Your preferred application launcher
-set $menu fuzzle
+set $menu fuzzel
 
 set $browser firefox
 
@@ -111,7 +111,7 @@ input type:keyboard {
     bindsym $mod+q kill
 
     # Start your launcher
-    bindsym $mod+d exec $menu
+    bindsym $mod+space exec $menu
 
     bindsym $mod+b exec $browser
 
