@@ -1,8 +1,8 @@
-# base desktop packages
 sway
 waybar
 kitty
 fuzzel
+yazi
 neovim
 lightdm-gtk
 lazygit
@@ -10,3 +10,5 @@ firefox
 stow
 flatpak
 jetbrain-mono-fonts
+plaza
+zsh
